@@ -460,8 +460,10 @@ a:hover { color: var(--blue); text-decoration-color: var(--blue); }
 
 .ballot-list .cross {
     position: absolute;
-    inset: -25%;
+    top: -25%;
+    left: -25%;
     width: 150%;
+    max-width: none;
     height: 150%;
     overflow: visible;
 }
@@ -716,8 +718,10 @@ a:hover { color: var(--blue); text-decoration-color: var(--blue); }
     padding: 1.25rem 1.5rem 1.4rem;
 }
 
-.card-body h3 { color: var(--ink); margin-bottom: .6rem; font-size: clamp(1.4rem, 2.2vw, 1.75rem); line-height: 1; }
-.card-text p { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.5; }
+.card-body h3 { color: var(--ink); margin-bottom: .6rem; font-size: clamp(1.3rem, 2vw, 1.6rem); line-height: 1.05; text-wrap: balance; }
+.cards.three .card-body h3 { font-size: clamp(1.2rem, 1.7vw, 1.4rem); }
+.card-text p { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.5; text-wrap: pretty; }
+.cards.three .card-text p { font-size: .97rem; }
 .card-text p:last-child { margin-bottom: 0; }
 
 .card-extra { font: 500 .78rem/1.5 var(--mono) !important; overflow-wrap: anywhere; }
@@ -738,7 +742,7 @@ a:hover { color: var(--blue); text-decoration-color: var(--blue); }
         row-gap: 0;
     }
 
-    .card-body h3 { align-self: center; margin-block: 0; padding-block: .25rem .85rem; }
+    .card-body h3 { align-self: start; margin-block: 0; padding-block: 0 .9rem; }
 }
 
 /* ---------- Actualités ---------- */
