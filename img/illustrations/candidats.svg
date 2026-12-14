@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
-  <circle cx="160" cy="120" r="104" fill="#fde7bd" opacity=".55"/>
-  <g>
-    <circle cx="70" cy="94" r="17" fill="#326496"/><path d="M42 148c0-20 12-32 28-32s28 12 28 32Z" fill="#326496"/>
-    <circle cx="115" cy="86" r="17" fill="#f5a21a"/><path d="M87 140c0-20 12-32 28-32s28 12 28 32Z" fill="#f5a21a"/>
-    <circle cx="160" cy="80" r="19" fill="#14284b"/><path d="M130 138c0-21 13-34 30-34s30 13 30 34Z" fill="#14284b"/>
-    <circle cx="205" cy="86" r="17" fill="#3f9b6a"/><path d="M177 140c0-20 12-32 28-32s28 12 28 32Z" fill="#3f9b6a"/>
-    <circle cx="250" cy="94" r="17" fill="#7ea6d3"/><path d="M222 148c0-20 12-32 28-32s28 12 28 32Z" fill="#7ea6d3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#111a2e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <g stroke-width="5">
+    <circle cx="56" cy="78" r="18" fill="#326496"/><path d="M26 140c0-22 13-36 30-36s30 14 30 36Z" fill="#326496"/>
+    <circle cx="108" cy="68" r="18" fill="#ff9f1a"/><path d="M78 130c0-22 13-36 30-36s30 14 30 36Z" fill="#ff9f1a"/>
+    <circle cx="160" cy="58" r="21" fill="#fffaf0"/><path d="M126 124c0-24 15-40 34-40s34 16 34 40Z" fill="#fffaf0"/>
+    <circle cx="212" cy="68" r="18" fill="#326496"/><path d="M182 130c0-22 13-36 30-36s30 14 30 36Z" fill="#326496"/>
+    <circle cx="264" cy="78" r="18" fill="#ff9f1a"/><path d="M234 140c0-22 13-36 30-36s30 14 30 36Z" fill="#ff9f1a"/>
   </g>
-  <rect x="48" y="170" width="224" height="18" rx="9" fill="#fff" stroke="#326496" stroke-width="3"/>
-  <rect x="48" y="170" width="152" height="18" rx="9" fill="#326496"/>
-  <path d="M200 160v38" stroke="#f5a21a" stroke-width="4" stroke-linecap="round"/>
+  <rect x="36" y="178" width="258" height="30" fill="#111a2e"/>
+  <rect x="28" y="170" width="258" height="30" fill="#fffaf0"/>
+  <rect x="28" y="170" width="168" height="30" fill="#ff9f1a"/>
+  <path d="M196 148v66" stroke-width="6"/>
+  <path d="M196 148h30l-8 12 8 12h-30" fill="#326496" stroke-width="4"/>
 </svg>
