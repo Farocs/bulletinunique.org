@@ -5,7 +5,7 @@
   <g stroke-width="4.500">
     <rect x="106" y="70" width="24" height="24"/><rect x="106" y="110" width="24" height="24"/><rect x="106" y="150" width="24" height="24"/>
   </g>
-  <path d="m110 82 7 8 12-17M110 122l7 8 12-17M110 162l7 8 12-17" stroke="#ff9f1a" stroke-width="7"/>
+  <path d="m109 74 18 18M127 74l-18 18M109 114l18 18M127 114l-18 18M109 154l18 18M127 154l-18 18" stroke="#111a2e" stroke-width="5"/>
   <path d="M146 76h58M146 90h36M146 116h58M146 130h30M146 156h58M146 170h42" stroke-width="5"/>
   <rect x="222" y="158" width="86" height="64" fill="#111a2e"/>
   <rect x="214" y="150" width="86" height="64" fill="#326496"/>

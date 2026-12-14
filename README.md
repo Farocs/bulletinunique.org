@@ -9,7 +9,7 @@ Site statique, sans étape de compilation ni dépendance : il suffit de servir l
 
 * `index.html`, `licences.html` : les pages
 * `css/style.css` : feuille de style unique (variables CSS, grid/flex)
-* `js/main.js` : JavaScript sans bibliothèque (menu, fenêtres de détail `<dialog>`, formulaire…)
+* `js/main.js` : JavaScript sans bibliothèque (menu, slogans, partage, formulaire…)
 * `img/illustrations/` : illustrations vectorielles originales (SVG)
 * `fonts/` : Big Shoulders Display, Source Serif 4 et IBM Plex Mono (SIL OFL), hébergées localement
 * `mail/contact_me.php` : envoi du formulaire de contact

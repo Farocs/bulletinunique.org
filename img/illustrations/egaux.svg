@@ -7,7 +7,7 @@
   <path d="M22 148h104a52 36 0 0 1-104 0Z" fill="#ff9f1a"/>
   <path d="M194 148h104a52 36 0 0 1-104 0Z" fill="#fffaf0"/>
   <rect x="44" y="104" width="40" height="44" fill="#fffaf0" stroke-width="4"/>
-  <path d="m53 116 22 22M75 116 53 138" stroke="#326496" stroke-width="6"/>
+  <path d="m53 116 22 22M75 116 53 138" stroke="#111a2e" stroke-width="6"/>
   <rect x="236" y="104" width="40" height="44" fill="#fffaf0" stroke-width="4"/>
-  <path d="m245 116 22 22M267 116l-22 22" stroke="#326496" stroke-width="6"/>
+  <path d="m245 116 22 22M267 116l-22 22" stroke="#111a2e" stroke-width="6"/>
 </svg>

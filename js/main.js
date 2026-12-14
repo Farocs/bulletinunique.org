@@ -133,51 +133,6 @@
         start();
     })();
 
-    /* ---------- Fenêtres de détail ---------- */
-    var dialogs = $$('dialog.dialog');
-
-    function openDialog(id, pushHash) {
-        var dlg = document.getElementById(id);
-        if (!dlg || dlg.tagName !== 'DIALOG') { return false; }
-        if (!dlg.open) { dlg.showModal(); }
-        if (pushHash && window.location.hash !== '#' + id) {
-            history.pushState(null, '', '#' + id);
-        }
-        return true;
-    }
-
-    document.addEventListener('click', function (e) {
-        var link = e.target.closest('a[data-dialog]');
-        if (link) {
-            e.preventDefault();
-            openDialog(link.getAttribute('href').slice(1), true);
-            return;
-        }
-        var closer = e.target.closest('[data-close]');
-        if (closer) { closer.closest('dialog').close(); }
-    });
-
-    dialogs.forEach(function (dlg) {
-        /* Clic sur le fond : fermeture */
-        dlg.addEventListener('click', function (e) {
-            if (e.target === dlg) { dlg.close(); }
-        });
-        dlg.addEventListener('close', function () {
-            if (window.location.hash === '#' + dlg.id) {
-                history.replaceState(null, '', window.location.pathname + window.location.search);
-            }
-        });
-    });
-
-    function openFromHash() {
-        var id = decodeURIComponent(window.location.hash.slice(1));
-        dialogs.forEach(function (d) { if (d.open && d.id !== id) { d.close(); } });
-        if (id) { openDialog(id, false); }
-    }
-
-    window.addEventListener('hashchange', openFromHash);
-    openFromHash();
-
     /* ---------- Boutons de partage ---------- */
     $$('.share a.popup').forEach(function (a) {
         a.addEventListener('click', function (e) {
