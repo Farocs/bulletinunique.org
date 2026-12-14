@@ -2,25 +2,17 @@
 <html lang="fr" xmlns:og="http://ogp.me/ns#">
 
 <head>
-
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#326496">
     <meta name="description" content="L'impression des bulletins de vote pour participer aux élections françaises pose problème. 99% des bulletins imprimés par millions sont victimes d'un gâchis financier, démocratique et écologique.">
     <meta name="author" content="Parti Pirate">
 
     <title>Bulletin Unique</title>
 
-    <!-- Bootstrap Core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="css/agency.css" rel="stylesheet">
-    <link href="css/rrssb.css" rel="stylesheet">
-
-    <!-- Custom Fonts -->
-    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-	<link href='css/Font_Avenir.css' rel='stylesheet' type='text/css'>
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="css/style.css" rel="stylesheet">
 
     <link rel="canonical" href="https://www.bulletinunique.org" />
     <meta property="og:image" content="https://www.bulletinunique.org/img/facebook.png" />
@@ -39,725 +31,508 @@
     <meta name="twitter:image:src" content="https://www.bulletinunique.org/img/social_media_fr.jpg">
     <meta name="twitter:site" content="@partipirate">
     <meta name="twitter:description" content="L'impression des bulletins de vote pour participer aux élections françaises pose problème. 99% des bulletins imprimés par millions sont victimes d'un gâchis financier, démocratique et écologique.">
-    
 
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="icon" type="image/png" href="favicon.png" />
-    <!--[if IE]><link rel="shortcut icon" type="image/x-icon" href="favicon.ico" /><![endif]-->
     <link rel="apple-touch-icon" href="img/touch-icon-iphone.png" />
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
-<body id="page-top" class="index">
+<body id="page-top">
 
-        <div class="container-fluid">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /> <circle cx="9" cy="9" r="2" /> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></symbol>
+<symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /> <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /> <path d="m9 15 6-6" /></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></symbol>
+<symbol id="i-file-signature" viewBox="0 0 24 24"><path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z" /> <path d="M14.487 7.858A1 1 0 0 1 14 7V2" /> <path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516" /> <path d="M8 18h1" /></symbol>
+<symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6" /> <path d="M10 14 21 3" /> <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /> <path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /></symbol>
+<symbol id="b-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></symbol>
+<symbol id="b-facebook" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+</svg>
 
-        </div>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
 
     <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top">
-        <div class="container-fluid">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-            <div class="row hidden-xs hidden-sm hidden-md">
-				<div class="fixed col-xs-2"><a href="#page-top"><img class="img-responsive" src="img/LogoTag.png" ALT="Logo" /></a></div>
-				<div class="col-xs-10"></div>
-			</div>
-            </div>
+    <header class="site-header" id="site-header">
+        <div class="wrap bar">
+            <a class="brand" href="#page-top"><img src="img/LogoTag.png" width="288" height="225" alt="Bulletin Unique – Un suffrage responsable"></a>
 
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li class="hidden">
-                        <a href="#page-top"></a>
-                    </li>
-					<li>
-                        <a class="page-scroll" href="#Résumé">Explications</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#Reforme">La Réforme</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#Argumentaire">Les arguments</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#actu">actualités</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#Outil">Les outils</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#contact">Contact</a>
-                    </li>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+                <span class="sr-only">Menu</span>
+                <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+            </button>
+
+            <nav aria-label="Navigation principale">
+                <ul class="menu" id="menu">
+                    <li><a href="#Résumé">Explications</a></li>
+                    <li><a href="#Reforme">La Réforme</a></li>
+                    <li><a href="#Argumentaire">Les arguments</a></li>
+                    <li><a href="#actu">Actualités</a></li>
+                    <li><a href="#Outil">Les outils</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
-            </div>
-            <!-- /.navbar-collapse -->
+            </nav>
         </div>
-        <!-- /.container-fluid -->
-    </nav>
+    </header>
+
+    <main id="contenu">
+
     <!-- Header -->
-    <header>
-	<div class="container-fluid">
-		<h1>La proposition Bulletin Unique</h1>
-		<div class="intro-text">
-			<div class="row">
-				<div class="col-lg-2"></div>
-				<div class="col-lg-10 text-center">
-			<h1 class="intro-heading">Bulletin Unique : Un suffrage responsable</h1>
-			<div class="carousel slide" data-ride="carousel">
-				<div class="carousel-inner">
-                    <div class="item active">
-                        <h2 class="section-heading">Des élections plus simplement organisées et moins chères ?<br />C'est possible avec le bulletin unique !</h4>
-                    </div>
-                    <div class="item">
-                        <h2 class="section-heading">Favoriser la diversité démocratique en respectant l'Égalité des chances ?<br />C'est possible avec le bulletin unique !</h4>
-                    </div>
-                    <div class="item">
-                        <h2 class="section-heading">Vous ne trouvez pas que tous ces bulletins inutilisés sont un sacré gâchis de papier ?<br />Avec le bulletin unique, on évite la gabegie !</h4>
-                    </div>
-                </div>
-				<div class="page-scroll" data-scrollreveal="enter bottom after .6s">
-					<a href="#Reforme" class="page-scroll btn btn-xl">En savoir plus ?</a>
-				</div>
-			</div>
-		</div>
-	</div>
-	</header>
-		<section id="Résumé">
-			<div class="container-fluid">
-				<div class="row">
-					<div class="col-lg-2"></div>
-					<div class="col-lg-10 text-left">
-						<h2 class="section-heading">C'est quoi un<br />BULLETIN UNIQUE ?</h2>
-						<p style="font-size: 150%">C’est une feuille de papier où figurent les noms de la totalité des candidat.e.s à une élection (et potentiellement les logos du parti représenté), les symboles des partis politiques et des candidats indépendants en compétition ainsi que des cases destinées à être cochées par l’électeur pour exprimer le vote.</p>
-					</div>
-			</div>
-			<div class="row">
-					<div class="col-lg-2"></div>
-					<div class="col-lg-10 text-left">
-						<h2 class="section-heading">Dans Quel contexte utiliser le<br />BULLETIN UNIQUE ?</h2>
-						<p style="font-size: 150%">À chaque élection, en France, les candidats et les partis politiques financent entièrement l’impression et le transport de leurs bulletins de vote. L’État rembourse ensuite ces frais aux candidats ayant obtenu plus de 5% des suffrages exprimés. Ce système est très coûteux, en plus d’avoir un impact écologique important, et défavorise les petits candidats et partis pour lesquels les coûts sont un frein. En Allemagne, aux États-Unis ou encore en Belgique, les citoyens votent en cochant le candidat de leur choix sur un bulletin unique, sur lequel apparaît l’ensemble des candidats ou des listes candidates.</p>
-					</div>
-        </div>
-    </section>
-    <!-- Reforme Section -->
-    <section id="Reforme">
-        <div class="container-fluid">
-            <div class="row">
-				<div class="col-lg-2"></div>
-                <div class="col-lg-10 text-left">
-                    <h2 class="section-heading">La Réforme</h2>
-                    <p style="font-size: 150%">L'impression des bulletins de vote pour participer aux élections françaises pose problème. 99% des bulletins imprimés par millions sont victimes d'un gâchis financier, démocratique et écologique.</p>
-					<p style="font-size: 150%">Les frais afférents, qui font partie des comptes de campagne, sont ensuite partiellement pris en charge par l’État, au terme d'un lourd mécanisme comptable. Le remplacement de cette impression individuelle par une gestion groupée allégerait considérablement l'empreinte écologique des élections françaises, en plus d'en améliorer l'empreinte démocratique.</p>
-					<p style="font-size: 150%">En effet, un bulletin de vote unique offrirait à tous un accès plus équitable à l'élection et favoriserait, par la même, le pluralisme politique. Les intérêts lobbyistes et bipartismes ne manqueront pas de défendre leurs positions, mais nous vous rappelons aussi qu'une telle mesure bénéficierait directement à l’État qui aujourd'hui rembourse ces coûteux frais d'impression.</p>
-					<p style="font-size: 150%">Au lieu de réserver le bulletin de vote à ceux qui ont les moyens de se l'offrir, réalisons des économies comptables pour l’État, et d'énergies pour la planète, en favorisant un accès équitable et démocratique aux élections pour tous.</p>
-				</div>
-            </div>
-        </div>
-    </section>
-    <!-- Etape Arguments -->
-        <section id="Argumentaire" style="width:97%; margin-left: auto; margin-right: auto;">
-            <div class="row">
-				<div class="col-lg-2"></div>
-                <div class="col-lg-10">
-                    <h2 class="section-heading">Pourquoi passer au BULLETIN UNIQUE ?</h3>
-                </div>
-            </div>
-            <div class="row">
-				<div class="col-lg-2"></div>
-                <div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#reduc_couts" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Vote.png" class="img-responsive" alt="Liasses de billets d'euros">
-                    </a>
-				</div>
-                <div class="col-md-3 col-sm-2 portfolio-caption">
-                    <h4>Pour des élections moins chères</h4>
-					<p>Avec la mise en place d’un bulletin unique, l’État peut prendre en charge financièrement l’impression et le transport de tous les bulletins. Cela lui coûtera presque quatre fois moins cher que le système actuel, qui consiste à rembourser les frais de campagne des candidat.e.s ayant obtenu plus de 5% des voix. Par ailleurs, les frais de transport et de gestion administrative sont mécaniquement amoindris.</p>
-                </div>
-                <div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#impact_ecolo" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Planete.png" class="img-responsive" alt="Impact écologique">
-                    </a>
-				</div>
-				<div class="col-md-3 col-sm-2 portfolio-caption">
-					<h4>Pour des élections plus respectueuses de l'environnement</h4>
-					<p>Au premier tour des législatives 2017, 1 300 tonnes de bulletins ont été imprimés. Avec la mise en place d’un bulletin unique, seul 110 tonnes de bulletins seront imprimés ! On divise la consommation de papier par 10 ! C’est également valable pour l’empreinte carbone que représente le transport de ces bulletins de vote !
+    <section class="hero" aria-labelledby="titre-principal">
+        <div class="wrap hero-grid">
+            <div>
+                <p class="eyebrow">La proposition Bulletin Unique</p>
+                <h1 id="titre-principal">Bulletin Unique&nbsp;: <em>Un suffrage responsable</em></h1>
 
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-lg-2"></div>
-                <div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#augment_equite" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Egaux.png" class="img-responsive" alt="Augmentation de l'équité de traitement entre les candidats">
-                    </a>
-				</div>
-                 <div class="col-md-3 col-sm-2 portfolio-caption">
-                     <h4>Pour des candidat.e.s tous égaux face au vote </h4>
-					<p>Aujourd’hui le coût d’une élection est un frein à l’aboutissement des candidatures de petits partis, qui ne disposent pas des fonds nécessaires. Avec la mise en place d’un bulletin unique, ce frein disparaît, et la pluralité politique est favorisée ! Le tirage au sort permet d’assurer l’ordre dans lequel les candidat.e.s sont inscris sur le bulletin, comme c’est actuellement le cas pour l’ordre de disposition des bulletins.</p>
-                 </div>
-				<div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#simplif_gestion" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Inscription.png" class="img-responsive" alt="Simplification de la gestion du bureau de vote">
-                    </a>
-				</div>
-                 <div class="col-md-3 col-sm-2 portfolio-caption">
-                     <h4>Pour une gestion simplifiée des bureaux de votes</h4>
-					<p>Avec la mise en place d’un bulletin unique, la gestion du bureau de vote est simplifiée : plus de retard de livraison, de bulletins manquants, refusés ou oubliés ! L'État, ou ses représentants, les préfectures, seront responsables de la mise en page des bulletins évitant ainsi la problématique de bulletins refusés, réimprimés, dispendieux avec une logistique coûteuse.</p>
-                 </div>
+                <div class="slider" data-slider>
+                    <div class="slides">
+                        <p class="slide is-active">Des élections plus simplement organisées et moins chères ?<br /><strong>C'est possible avec le bulletin unique !</strong></p>
+                        <p class="slide">Favoriser la diversité démocratique en respectant l'Égalité des chances ?<br /><strong>C'est possible avec le bulletin unique !</strong></p>
+                        <p class="slide">Vous ne trouvez pas que tous ces bulletins inutilisés sont un sacré gâchis de papier ?<br /><strong>Avec le bulletin unique, on évite la gabegie !</strong></p>
+                    </div>
+                    <ul class="dots" aria-label="Messages">
+                        <li><button type="button" aria-label="Message 1" aria-current="true"></button></li>
+                        <li><button type="button" aria-label="Message 2"></button></li>
+                        <li><button type="button" aria-label="Message 3"></button></li>
+                    </ul>
                 </div>
-            </div>
-    </section>
-    <!-- Etape Contre Arguments -->
-        <section id="ContreArgumentaire" style="width:97%; margin-left: auto; margin-right: auto;">
-            <div class="row">
-			<div class="col-lg-12"></div>
-				<div class="col-lg-2"></div>
-                <div class="col-lg-10">
-                    <h2 class="section-heading">Qu’est-ce qui peut freiner le BULLETIN UNIQUE ?</h2>
-                </div>
-            </div>
-            <div class="row">
-			<div class="col-lg-2"></div>
-                <div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#complex_votants" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Complexe.png" class="img-responsive" alt="Complexification pour les votants">
-                    </a>
-				</div>
-                <div class="col-md-3 col-sm-2 portfolio-caption">
-                    <h4>“Ce sera trop compliqué”</h4>
-					<p>Le bulletin unique est déjà utilisé dans plusieurs pays, et fonctionne très bien ! Les Américains ont même un des systèmes de vote les plus compliqués au monde, avec plusieurs questions sur un même bulletin ! Il suffira de cocher la case du candidat pour lequel on souhaite voter.</p>
-                </div>
-                <div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#handi_cogni" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Isoloir.png" class="img-responsive" alt="handicap cognitif ou visuel">
-                    </a>
-                </div>
-                <div class="col-md-3 col-sm-2 portfolio-caption">
-                    <h4>“Les personnes en situation de handicap cognitif ou visuel auront des difficultés à voter”</h4>
-					<p>La difficulté pour les personnes en situation de handicap ne sera ni plus ni moins importante qu’à l’heure actuelle, puisque les caractéristiques visuelles ne changeront pas, et chaque candidat ou liste pourra y faire figurer son logo, comme à l’heure actuelle.</p>
-                </div>
-                </div>
-			</div>
-			<div class="row">
-			<div class="col-lg-2"></div>
-                <div class="col-md-2 col-sm-2 portfolio-item">
-                    <a href="#trop_candidats" class="portfolio-link" data-toggle="modal">
-                        <img src="img/portfolio/Candidat.e.s_2.png" class="img-responsive" alt="On va avoir trop de candidats">
-                    </a>
-                </div>
-                <div class="col-md-3 col-sm-2 portfolio-caption">
-                    <h4>On va avoir trop de candidats</h4>
-					<p>La présence des candidats peut être conditionnée par un système de soutien citoyen, sur le modèle des Initiatives Citoyenne Européenne (ICE) par exemple.</p>
-                </div>
+
+                <div class="hero-cta">
+                    <a href="#Reforme" class="btn btn-accent">En savoir plus ? <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    <a href="#Outil" class="btn btn-ghost">Les outils pour agir</a>
                 </div>
             </div>
 
+            <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 480 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="240" cy="220" r="204" fill="#fff" opacity=".7"/>
+                    <circle cx="240" cy="220" r="150" fill="#eaf1f9"/>
+                    <g transform="rotate(-4 240 190)">
+                        <rect x="136" y="34" width="208" height="310" rx="16" fill="#fff" stroke="#e6e0d2" stroke-width="2"/>
+                        <path d="M136 50a16 16 0 0 1 16-16h176a16 16 0 0 1 16 16v38H136Z" fill="#326496"/>
+                        <text x="240" y="68" text-anchor="middle" font-family="Bricolage Grotesque, Inter, sans-serif" font-weight="800" font-size="17" letter-spacing="1.5" fill="#fff">BULLETIN UNIQUE</text>
+                        <rect x="148" y="102" width="184" height="42" rx="10" fill="#fdf1d9"/>
+                        <g stroke="#326496" stroke-width="3">
+                            <rect x="160" y="112" width="22" height="22" rx="5" fill="#fff"/>
+                            <rect x="160" y="152" width="22" height="22" rx="5" fill="#fff" stroke="#c9d3e0"/>
+                            <rect x="160" y="192" width="22" height="22" rx="5" fill="#fff" stroke="#c9d3e0"/>
+                            <rect x="160" y="232" width="22" height="22" rx="5" fill="#fff" stroke="#c9d3e0"/>
+                            <rect x="160" y="272" width="22" height="22" rx="5" fill="#fff" stroke="#c9d3e0"/>
+                        </g>
+                        <path d="m164 123 6 7 13-16" stroke="#f5a21a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="206" cy="123" r="9" fill="#326496"/>
+                        <circle cx="206" cy="163" r="9" fill="#f5a21a"/>
+                        <circle cx="206" cy="203" r="9" fill="#3f9b6a"/>
+                        <circle cx="206" cy="243" r="9" fill="#12233d"/>
+                        <circle cx="206" cy="283" r="9" fill="#7ea6d3"/>
+                        <g stroke-linecap="round" stroke-width="7">
+                            <path d="M228 123h78" stroke="#12233d"/>
+                            <path d="M228 163h62M228 203h82M228 243h56M228 283h70" stroke="#c9d3e0"/>
+                        </g>
+                    </g>
+                    <rect x="84" y="330" width="312" height="92" rx="16" fill="#326496"/>
+                    <path d="M84 346a16 16 0 0 1 16-16h280a16 16 0 0 1 16 16v14H84Z" fill="#12233d"/>
+                    <rect x="164" y="338" width="152" height="9" rx="4.5" fill="#050d1a"/>
+                    <rect x="110" y="380" width="64" height="8" rx="4" fill="#fff" opacity=".35"/>
+                    <circle cx="352" cy="388" r="16" fill="#f5a21a"/>
+                    <path d="m344 388 6 6 11-13" stroke="#12233d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <g transform="rotate(-6 70 282)">
+                        <rect x="4" y="262" width="132" height="40" rx="20" fill="#fff" stroke="#e6e0d2" stroke-width="2"/>
+                        <circle cx="26" cy="282" r="9" fill="#3f9b6a"/>
+                        <path d="m21.500 282 3.200 3.400 6-7" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/>
+                        <text x="42" y="287" font-family="Inter, sans-serif" font-weight="700" font-size="13" fill="#12233d">Tous les candidats</text>
+                    </g>
+                    <g transform="rotate(5 398 170)">
+                        <rect x="322" y="150" width="152" height="42" rx="21" fill="#f5a21a"/>
+                        <text x="398" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="13" fill="#12233d">1 seule case à cocher</text>
+                    </g>
+                </svg>
+            </div>
         </div>
     </section>
 
-<!-- About -->
-  <section class="page-section" id="actu">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12 text-center">
-          <h2 class="section-heading text-uppercase">Actualités du projet</h2>
-          <h3 class="section-subheading text-muted">Vous trouverez ici l'historique et les dernières actualités du projet.</h3>
+    <!-- Chiffres clés -->
+    <div class="facts reveal">
+        <div class="wrap">
+            <div class="facts-grid">
+                <p class="fact"><b>÷ 10</b><span>la consommation de papier : 1 300 tonnes de bulletins imprimés au premier tour des législatives 2017, 110 tonnes avec un bulletin unique.</span></p>
+                <p class="fact"><b>≈ 4×</b><span>moins cher que le système actuel, qui consiste à rembourser les frais de campagne des candidat.e.s ayant obtenu plus de 5% des voix.</span></p>
+                <p class="fact"><b>99 %</b><span>des bulletins imprimés par millions sont victimes d'un gâchis financier, démocratique et écologique.</span></p>
+            </div>
         </div>
-      </div>
-      <div class="row">
-        <div class="col-lg-12">
-          <ul class="timeline">
-            <li>
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/1.jpg" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>18 février 2019</h4>
-                  <h4 class="subheading">Livraison du Kit Bulletin Unique</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">Chaque député et chaque sénateur a reçu début février 2019 un courrier contenant le projet de loi, en tract et un exemple de bulletin unique.</p>
-                </div>
-              </div>
-            </li>
-            <li class="timeline-inverted">
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/3.png" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>26 février 2019</h4>
-                  <h4 class="subheading">Question écrite au gouvernement</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">La députée O'PETIT a posé une question écrite au gouvernement, qui a répondu le 2 avril<br />
-										Référence : <a href="http://questions.assemblee-nationale.fr/q15/15-17254QE.htm" alt="Lien vers la question au gouvernement sur le site de l'assemblée nationale">Question écrite n° 17254</a></p>
-                </div>
-              </div>
-            </li>
-            <li class="timeline-panel">
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/2.png" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>14 mars 2019</h4>
-                  <h4 class="subheading">Question écrite au gouvernement</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">Le sénateur DÉTRAIGNE a posé une question écrite au gouvernement, qui a répondu le 18 avril<br />
-										Référence : <a href="https://www.senat.fr/questions/base/2019/qSEQ190309434.html" alt="Lien vers la question au gouvernement sur le site du sénat">Question écrite n° 09434</a></p>
-                </div>
-              </div>
-            </li>
-            <li class="timeline-inverted">
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/3.png" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>27 mars 2019</h4>
-                  <h4 class="subheading">Dépôt d'une proposition de loi</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">Notre proposition de loi est reprise et déposée par Madame Marie-France LORHO<br />
-										Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/dossiers/instauration_bulletin_vote_unique" alt="Lien vers le dossier législatif de la proposition de loi">Dossier législatif</a></p>
-                </div>
-              </div>
-            </li>
-            <li class="timeline-panel">
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/3.png" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>17 septembre 2019</h4>
-                  <h4 class="subheading">Amendement à la proposition de loi de clarification du droit électoral</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">Amendement N°77 par Erwan BALANANT, ayant pour objectif de demander au Gouvernement la création d'un rapport étudiant l'impact d'une telle mesure.<br />
-										Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/dossiers/clarification_dispositions_droit_electoral" alt="Lien vers le dossier législatif de la proposition de loi">Dossier législatif</a><br />
-										Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/amendements/2208/AN/77" alt="Lien vers l'amendement à la proposition de loi">Amendement N°77</a></p>
-                </div>
-              </div>
-            </li>
-            <li class="timeline-inverted">
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/2.png" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>8 octobre 2019</h4>
-                  <h4 class="subheading">Dépôt de deux propositions de loi</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">Proposition de loi et proposition de loi organique ayant pour objectif l'instauration d'un bulletin de vote unique.<br />
-										Proposition de loi organique : <a href="http://www.senat.fr/leg/ppl19-026.html" alt="Lien vers le dossier législatif de la proposition de loi organique">Dossier législatif</a><br />
-										Proposition de loi : <a href="https://www.senat.fr/leg/ppl19-025.html" alt="Lien vers le dossier législatif de la proposition de loi">Dossier législatif</a></p>
-                </div>
-              </div>
-            </li>
-			<li class="timeline-panel">
-              <div class="timeline-image">
-                <img class="rounded-circle img-fluid" src="img/actus/3.png" alt="">
-              </div>
-              <div class="timeline-panel">
-                <div class="timeline-heading">
-                  <h4>21 janvier 2020</h4>
-                  <h4 class="subheading">Dépôt d'une proposition de loi</h4>
-                </div>
-                <div class="timeline-body">
-                  <p class="text-muted">Proposition de loi visant à instaurer un bulletin de vote unique pour les élections législatives.<br />
-										Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/dossiers/bulletin_vote_unique_pour_legislatives" alt="Lien vers le dossier législatif de la proposition de loi">Dossier Législatif</a><br />
-                </div>
-              </div>
-            </li>
-            <li class="timeline-panel">
-              <div class="timeline-image">
-                <h4><br />À suivre !</h4>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </div>
     </div>
-  </section>
 
-    <!-- About Outil -->
-    <section id="Outil">
-        <div class="container-fluid">
-            <div class="row">
-				<div class="col-lg-2"></div>
-                <div class="col-lg-10">
-                    <h2 class="section-heading">Comment promouvoir le BULLETIN UNIQUE ?</h2>
-                    <p class="section-subheading text-muted">Liste des outils que vous pouvez utiliser pour faire la promotion du rapport autour de vous. Si vous avez créé des ressources dans cet objectif, vous pouvez nous contacter pour qu'elles soient ajoutées sur cette page (bannières, vidéos, tracts, ...).</p>
-                </div>
-            </div>
-            <div class="row">
-				<div class="col-lg-2"></div>
-                <div class="col-md-1">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-file-text-o fa-stack-1x fa-inverse"></i>
-                    </span>
-				</div>
-				<div class="col-md-3">
-                    <h3 class="service-heading">Le texte de la réforme</h3>
-                    <p class="text-muted">Vous trouverez ici le texte de la réforme : <a href="docs/projet_de_loi.pdf" alt="Lien vers le projet de loi">lien</a><br /><br /></p>
-                </div>
-                <div class="col-md-1">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-share fa-stack-1x fa-inverse"></i>
-                    </span>
-				</div>
-				<div class="col-md-3">
-                    <h3 class="service-heading">Suivez nous sur vos réseaux</h3>
-                    <p class="text-muted">
-						Twitter : <a href="https://twitter.com/Bulletin_Unique" alt="Lien vers le profil Twitter">Profil Twitter</a><br />
-						Facebook :  <a href="https://www.facebook.com/BulletinUnique/" alt="Lien vers notre page Facebook">Notre page Facebook</a></p>
-                </div>
-			</div>
-			<div class="row">
-				<div class="col-lg-2"></div>
-					<div class="col-md-1">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-file-image-o fa-stack-1x fa-inverse"></i>
-                    </span>
-					</div>
-					<div class="col-md-3">
-                    <h3 class="service-heading">Tract à diffuser</h3>
-                    <p class="text-muted">Vous voulez nous aider en distribuant un tract ? Notre flyer est téléchargeable ici : <a href="docs/BU_FLYER_INTERNET.pdf" alt="Lien vers le projet de loi">Télécharger le flyer</a></p>
-                </div>
-					<div class="col-md-1">
-                    <span class="fa-stack fa-4x">
-                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                        <i class="fa fa-file-text-o fa-stack-1x fa-inverse"></i>
-                    </span>
-					</div>
-					<div class="col-md-3">
-                    <h3 class="service-heading">La pétition</h3>
-                    <p class="text-muted">Pour nous soutenir, vous pouvez signer la pétition ici : <strong>Prochainement en ligne</strong></p>
-				</div>
-			</div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Contactez nous</h2>
-                    <h3 class="section-subheading text-primary">Vous voulez en savoir plus ?<br/>Il manque des soutiens et réactions sur la page ?</h3>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-12">
-                    <form name="sentMessage" id="contactForm" novalidate>
-                        <div class="row">
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <input type="text" class="form-control" placeholder="Votre nom *" id="name" required data-validation-required-message="Merci de saisir votre nom.">
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="form-group">
-                                    <input type="email" class="form-control" placeholder="Votre Email *" id="email" required data-validation-required-message="Merci de saisir une adresse email.">
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <textarea class="form-control" placeholder="Votre message *" id="message" required data-validation-required-message="Merci de saisir un message."></textarea>
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                            </div>
-                            <div class="clearfix"></div>
-                            <div class="col-lg-12 text-center">
-                                <div id="success"></div>
-                                <button type="submit" class="btn btn-xl">Envoyer votre message</button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
+    <section class="section" id="Résumé">
+        <div class="wrap">
+            <div class="duo">
+                <article class="panel reveal">
+                    <div class="num" aria-hidden="true">?</div>
+                    <h3>C'est quoi un<br /><span class="caps">BULLETIN UNIQUE</span> ?</h3>
+                    <p>C’est une feuille de papier où figurent les noms de la totalité des candidat.e.s à une élection (et potentiellement les logos du parti représenté), les symboles des partis politiques et des candidats indépendants en compétition ainsi que des cases destinées à être cochées par l’électeur pour exprimer le vote.</p>
+                </article>
+                <article class="panel accent reveal">
+                    <div class="num" aria-hidden="true">→</div>
+                    <h3>Dans Quel contexte utiliser le<br /><span class="caps">BULLETIN UNIQUE</span> ?</h3>
+                    <p>À chaque élection, en France, les candidats et les partis politiques financent entièrement l’impression et le transport de leurs bulletins de vote. L’État rembourse ensuite ces frais aux candidats ayant obtenu plus de 5% des suffrages exprimés. Ce système est très coûteux, en plus d’avoir un impact écologique important, et défavorise les petits candidats et partis pour lesquels les coûts sont un frein. En Allemagne, aux États-Unis ou encore en Belgique, les citoyens votent en cochant le candidat de leur choix sur un bulletin unique, sur lequel apparaît l’ensemble des candidats ou des listes candidates.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <footer>
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-md-4">
-                    <span class="copyright small">Site créé par le <a href="https://www.partipirate.org/">Parti Pirate</a> et <a href="https://anouslademocratie.fr/">à nous la démocratie</a></span>
-                </div>
-                <div class="col-md-4">
-                    <ul class="list-inline social-buttons">
-                        <li><a href="https://twitter.com/Bulletin_Unique"><i class="fa fa-twitter"></i></a>
-                        </li>
-                        <li><a href="https://www.facebook.com/BulletinUnique/"><i class="fa fa-facebook"></i></a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-md-4">
-                    <ul class="list-inline quicklinks">
-                        <li><span class="copyright small"><a href="licences.html">Mentions Légales et licences</a></span>
-                        </li>
-                    </ul>
-                </div>
+    <!-- Reforme Section -->
+    <section class="section section-alt" id="Reforme">
+        <div class="wrap reform">
+            <div class="section-head reveal">
+                <span class="kicker">Le projet</span>
+                <h2>La Réforme</h2>
             </div>
+            <div class="reform-body reveal">
+                <p>L'impression des bulletins de vote pour participer aux élections françaises pose problème. 99% des bulletins imprimés par millions sont victimes d'un gâchis financier, démocratique et écologique.</p>
+                <p>Les frais afférents, qui font partie des comptes de campagne, sont ensuite partiellement pris en charge par l’État, au terme d'un lourd mécanisme comptable. Le remplacement de cette impression individuelle par une gestion groupée allégerait considérablement l'empreinte écologique des élections françaises, en plus d'en améliorer l'empreinte démocratique.</p>
+                <p>En effet, un bulletin de vote unique offrirait à tous un accès plus équitable à l'élection et favoriserait, par la même, le pluralisme politique. Les intérêts lobbyistes et bipartismes ne manqueront pas de défendre leurs positions, mais nous vous rappelons aussi qu'une telle mesure bénéficierait directement à l’État qui aujourd'hui rembourse ces coûteux frais d'impression.</p>
+                <p>Au lieu de réserver le bulletin de vote à ceux qui ont les moyens de se l'offrir, réalisons des économies comptables pour l’État, et d'énergies pour la planète, en favorisant un accès équitable et démocratique aux élections pour tous.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Etape Arguments -->
+    <section class="section" id="Argumentaire">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="kicker">Les arguments</span>
+                <h2>Pourquoi passer au <span class="caps">BULLETIN UNIQUE</span> ?</h2>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#reduc_couts" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/couts.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>Pour des élections moins chères</h3>
+                        <p>Avec la mise en place d’un bulletin unique, l’État peut prendre en charge financièrement l’impression et le transport de tous les bulletins. Cela lui coûtera presque quatre fois moins cher que le système actuel, qui consiste à rembourser les frais de campagne des candidat.e.s ayant obtenu plus de 5% des voix. Par ailleurs, les frais de transport et de gestion administrative sont mécaniquement amoindris.</p>
+                        <a class="link-more" href="#reduc_couts" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#impact_ecolo" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/ecolo.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>Pour des élections plus respectueuses de l'environnement</h3>
+                        <p>Au premier tour des législatives 2017, 1 300 tonnes de bulletins ont été imprimés. Avec la mise en place d’un bulletin unique, seul 110 tonnes de bulletins seront imprimés ! On divise la consommation de papier par 10 ! C’est également valable pour l’empreinte carbone que représente le transport de ces bulletins de vote !</p>
+                        <a class="link-more" href="#impact_ecolo" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#augment_equite" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/egaux.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>Pour des candidat.e.s tous égaux face au vote</h3>
+                        <p>Aujourd’hui le coût d’une élection est un frein à l’aboutissement des candidatures de petits partis, qui ne disposent pas des fonds nécessaires. Avec la mise en place d’un bulletin unique, ce frein disparaît, et la pluralité politique est favorisée ! Le tirage au sort permet d’assurer l’ordre dans lequel les candidat.e.s sont inscris sur le bulletin, comme c’est actuellement le cas pour l’ordre de disposition des bulletins.</p>
+                        <a class="link-more" href="#augment_equite" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#simplif_gestion" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/gestion.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>Pour une gestion simplifiée des bureaux de votes</h3>
+                        <p>Avec la mise en place d’un bulletin unique, la gestion du bureau de vote est simplifiée : plus de retard de livraison, de bulletins manquants, refusés ou oubliés ! L'État, ou ses représentants, les préfectures, seront responsables de la mise en page des bulletins évitant ainsi la problématique de bulletins refusés, réimprimés, dispendieux avec une logistique coûteuse.</p>
+                        <a class="link-more" href="#simplif_gestion" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Etape Contre Arguments -->
+    <section class="section section-tint" id="ContreArgumentaire">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="kicker">Les objections</span>
+                <h2>Qu’est-ce qui peut freiner le <span class="caps">BULLETIN UNIQUE</span> ?</h2>
+            </div>
+            <div class="cards three">
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#complex_votants" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/complexe.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>“Ce sera trop compliqué”</h3>
+                        <p>Le bulletin unique est déjà utilisé dans plusieurs pays, et fonctionne très bien ! Les Américains ont même un des systèmes de vote les plus compliqués au monde, avec plusieurs questions sur un même bulletin ! Il suffira de cocher la case du candidat pour lequel on souhaite voter.</p>
+                        <a class="link-more" href="#complex_votants" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#handi_cogni" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/accessible.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>“Les personnes en situation de handicap cognitif ou visuel auront des difficultés à voter”</h3>
+                        <p>La difficulté pour les personnes en situation de handicap ne sera ni plus ni moins importante qu’à l’heure actuelle, puisque les caractéristiques visuelles ne changeront pas, et chaque candidat ou liste pourra y faire figurer son logo, comme à l’heure actuelle.</p>
+                        <a class="link-more" href="#handi_cogni" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <a class="card-art portfolio-link" href="#trop_candidats" data-dialog tabindex="-1" aria-hidden="true"><img src="img/illustrations/candidats.svg" width="320" height="240" loading="lazy" alt=""></a>
+                    <div class="card-body">
+                        <h3>On va avoir trop de candidats</h3>
+                        <p>La présence des candidats peut être conditionnée par un système de soutien citoyen, sur le modèle des Initiatives Citoyenne Européenne (ICE) par exemple.</p>
+                        <a class="link-more" href="#trop_candidats" data-dialog>En savoir plus <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actualités -->
+    <section class="section" id="actu">
+        <div class="wrap">
+            <div class="section-head center reveal">
+                <span class="kicker">Historique</span>
+                <h2>Actualités du projet</h2>
+                <p>Vous trouverez ici l'historique et les dernières actualités du projet.</p>
+            </div>
+            <ol class="timeline">
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/1.jpg" width="300" height="300" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2019-02-18">18 février 2019</time>
+                        <h3>Livraison du Kit Bulletin Unique</h3>
+                        <p>Chaque député et chaque sénateur a reçu début février 2019 un courrier contenant le projet de loi, en tract et un exemple de bulletin unique.</p>
+                    </div>
+                </li>
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/3.png" width="290" height="290" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2019-02-26">26 février 2019</time>
+                        <h3>Question écrite au gouvernement</h3>
+                        <p>La députée O'PETIT a posé une question écrite au gouvernement, qui a répondu le 2 avril</p>
+                        <p>Référence : <a href="http://questions.assemblee-nationale.fr/q15/15-17254QE.htm" title="Lien vers la question au gouvernement sur le site de l'assemblée nationale">Question écrite n° 17254</a></p>
+                    </div>
+                </li>
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/2.png" width="300" height="301" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2019-03-14">14 mars 2019</time>
+                        <h3>Question écrite au gouvernement</h3>
+                        <p>Le sénateur DÉTRAIGNE a posé une question écrite au gouvernement, qui a répondu le 18 avril</p>
+                        <p>Référence : <a href="https://www.senat.fr/questions/base/2019/qSEQ190309434.html" title="Lien vers la question au gouvernement sur le site du sénat">Question écrite n° 09434</a></p>
+                    </div>
+                </li>
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/3.png" width="290" height="290" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2019-03-27">27 mars 2019</time>
+                        <h3>Dépôt d'une proposition de loi</h3>
+                        <p>Notre proposition de loi est reprise et déposée par Madame Marie-France LORHO</p>
+                        <p>Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/dossiers/instauration_bulletin_vote_unique" title="Lien vers le dossier législatif de la proposition de loi">Dossier législatif</a></p>
+                    </div>
+                </li>
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/3.png" width="290" height="290" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2019-09-17">17 septembre 2019</time>
+                        <h3>Amendement à la proposition de loi de clarification du droit électoral</h3>
+                        <p>Amendement N°77 par Erwan BALANANT, ayant pour objectif de demander au Gouvernement la création d'un rapport étudiant l'impact d'une telle mesure.</p>
+                        <p>Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/dossiers/clarification_dispositions_droit_electoral" title="Lien vers le dossier législatif de la proposition de loi">Dossier législatif</a></p>
+                        <p>Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/amendements/2208/AN/77" title="Lien vers l'amendement à la proposition de loi">Amendement N°77</a></p>
+                    </div>
+                </li>
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/2.png" width="300" height="301" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2019-10-08">8 octobre 2019</time>
+                        <h3>Dépôt de deux propositions de loi</h3>
+                        <p>Proposition de loi et proposition de loi organique ayant pour objectif l'instauration d'un bulletin de vote unique.</p>
+                        <p>Proposition de loi organique : <a href="http://www.senat.fr/leg/ppl19-026.html" title="Lien vers le dossier législatif de la proposition de loi organique">Dossier législatif</a></p>
+                        <p>Proposition de loi : <a href="https://www.senat.fr/leg/ppl19-025.html" title="Lien vers le dossier législatif de la proposition de loi">Dossier législatif</a></p>
+                    </div>
+                </li>
+                <li class="t-item reveal">
+                    <div class="t-media"><img src="img/actus/3.png" width="290" height="290" loading="lazy" alt=""></div>
+                    <div class="t-card">
+                        <time datetime="2020-01-21">21 janvier 2020</time>
+                        <h3>Dépôt d'une proposition de loi</h3>
+                        <p>Proposition de loi visant à instaurer un bulletin de vote unique pour les élections législatives.</p>
+                        <p>Référence : <a href="http://www.assemblee-nationale.fr/dyn/15/dossiers/bulletin_vote_unique_pour_legislatives" title="Lien vers le dossier législatif de la proposition de loi">Dossier Législatif</a></p>
+                    </div>
+                </li>
+                <li class="t-item t-next reveal">
+                    <div class="t-media" aria-hidden="true">…</div>
+                    <div class="t-card"><h3>À suivre !</h3></div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Outils -->
+    <section class="section section-alt" id="Outil">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="kicker">Passez à l'action</span>
+                <h2>Comment promouvoir le <span class="caps">BULLETIN UNIQUE</span> ?</h2>
+                <p>Liste des outils que vous pouvez utiliser pour faire la promotion du rapport autour de vous. Si vous avez créé des ressources dans cet objectif, vous pouvez nous contacter pour qu'elles soient ajoutées sur cette page (bannières, vidéos, tracts, ...).</p>
+            </div>
+            <div class="tools">
+                <article class="tool reveal">
+                    <div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg></div>
+                    <h3>Le texte de la réforme</h3>
+                    <p>Vous trouverez ici le texte de la réforme : <a href="docs/projet_de_loi.pdf" title="Lien vers le projet de loi">lien</a></p>
+                </article>
+                <article class="tool reveal">
+                    <div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-share-2"/></svg></div>
+                    <h3>Suivez nous sur vos réseaux</h3>
+                    <p>Twitter : <a href="https://twitter.com/Bulletin_Unique" title="Lien vers le profil Twitter">Profil Twitter</a></p>
+                    <p>Facebook : <a href="https://www.facebook.com/BulletinUnique/" title="Lien vers notre page Facebook">Notre page Facebook</a></p>
+                </article>
+                <article class="tool reveal">
+                    <div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg></div>
+                    <h3>Tract à diffuser</h3>
+                    <p>Vous voulez nous aider en distribuant un tract ? Notre flyer est téléchargeable ici : <a href="docs/BU_FLYER_INTERNET.pdf" title="Lien vers le flyer">Télécharger le flyer</a></p>
+                </article>
+                <article class="tool reveal">
+                    <div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-file-signature"/></svg></div>
+                    <h3>La pétition</h3>
+                    <p>Pour nous soutenir, vous pouvez signer la pétition ici : <strong>Prochainement en ligne</strong></p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <div class="wrap">
+            <div class="section-head center reveal">
+                <span class="kicker">Contact</span>
+                <h2>Contactez nous</h2>
+                <p>Vous voulez en savoir plus ?<br />Il manque des soutiens et réactions sur la page ?</p>
+            </div>
+            <form class="form-card reveal" name="sentMessage" id="contactForm" novalidate>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Votre nom *</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required data-message="Merci de saisir votre nom.">
+                        <p class="field-error" aria-live="polite"></p>
+                    </div>
+                    <div class="field">
+                        <label for="email">Votre Email *</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required data-message="Merci de saisir une adresse email." data-message-invalid="Merci de saisir une adresse email valide.">
+                        <p class="field-error" aria-live="polite"></p>
+                    </div>
+                    <div class="field full">
+                        <label for="message">Votre message *</label>
+                        <textarea id="message" name="message" required data-message="Merci de saisir un message."></textarea>
+                        <p class="field-error" aria-live="polite"></p>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <div id="success" role="status" style="width:100%"></div>
+                    <button type="submit" class="btn">Envoyer votre message <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <p>Site créé par le <a href="https://www.partipirate.org/">Parti Pirate</a> et <a href="https://anouslademocratie.fr/">à nous la démocratie</a></p>
+            <ul class="social">
+                <li><a href="https://twitter.com/Bulletin_Unique" aria-label="Twitter"><svg class="icon icon-fill" aria-hidden="true"><use href="#b-x"/></svg></a></li>
+                <li><a href="https://www.facebook.com/BulletinUnique/" aria-label="Facebook"><svg class="icon icon-fill" aria-hidden="true"><use href="#b-facebook"/></svg></a></li>
+            </ul>
+            <p><a href="licences.html">Mentions Légales et licences</a></p>
         </div>
     </footer>
 
-    <div id="share">
-    <h2 class="title">Faites circuler l'information !</h2>
-	<ul class="rrssb-buttons clearfix">
-    <li class="rrssb-twitter">
-        <a href="https://twitter.com/share?text=Je%20soutiens%20le%20projet%20du%20bulletin%20unique;url=https%3A%2F%2Fwww.bulletinunique.org" title="Partager sur Twitter" class="popup">
-            <span class="rrssb-icon">
-                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-                     width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
-                <path d="M24.253,8.756C24.689,17.08,18.297,24.182,9.97,24.62c-3.122,0.162-6.219-0.646-8.861-2.32c2.703,0.179,5.376-0.648,7.508-2.321c-2.072-0.247-3.818-1.661-4.489-3.638c0.801,0.128,1.62,0.076,2.399-0.155C4.045,15.72,2.215,13.6,2.115,11.077c0.688,0.275,1.426,0.407,2.168,0.386c-2.135-1.65-2.729-4.621-1.394-6.965C5.575,7.816,9.54,9.84,13.803,10.071c-0.842-2.739,0.694-5.64,3.434-6.482c2.018-0.623,4.212,0.044,5.546,1.683c1.186-0.213,2.318-0.662,3.329-1.317c-0.385,1.256-1.247,2.312-2.399,2.942c1.048-0.106,2.069-0.394,3.019-0.851C26.275,7.229,25.39,8.196,24.253,8.756z"/>
-                </svg>
-            </span>
-            <span class="rrssb-text">twitter</span>
-        </a>
-    </li>
-    <li class="rrssb-facebook">
-        <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.bulletinunique.org&amp;t=Je%20soutiens%20le%20projet%20du%20bulletin%20unique" title="Partager sur Facebook" class="popup">
-            <span class="rrssb-icon">
-                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
-                    <path d="M27.825,4.783c0-2.427-2.182-4.608-4.608-4.608H4.783c-2.422,0-4.608,2.182-4.608,4.608v18.434c0,2.427,2.181,4.608,4.608,4.608H14V17.379h-3.379v-4.608H14v-1.795c0-3.089,2.335-5.885,5.192-5.885h3.718v4.608h-3.726c-0.408,0-0.884,0.492-0.884,1.236v1.836h4.609v4.608h-4.609v10.446h4.916c2.422,0,4.608-2.188,4.608-4.608V4.783z"/>
-                </svg>
-            </span>
-            <span class="rrssb-text">facebook</span>
-        </a>
-    </li>
-    <li class="rrssb-googleplus">
-        <a href="https://plus.google.com/share?url=Je%20soutiens%20le%20projet%20du%20bulletin%20unique%20https%3A%2F%2Fwww.bulletinunique.org" class="popup">
-            <span class="rrssb-icon">
-                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" 
-     width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
-                    <g><g><path d="M14.703,15.854l-1.219-0.948c-0.372-0.308-0.88-0.715-0.88-1.459c0-0.748,0.508-1.223,0.95-1.663c1.42-1.119,2.839-2.309,2.839-4.817c0-2.58-1.621-3.937-2.399-4.581h2.097l2.202-1.383h-6.67c-1.83,0-4.467,0.433-6.398,2.027C3.768,4.287,3.059,6.018,3.059,7.576c0,2.634,2.022,5.328,5.604,5.328c0.339,0,0.71-0.033,1.083-0.068c-0.167,0.408-0.336,0.748-0.336,1.324c0,1.04,0.551,1.685,1.011,2.297c-1.524,0.104-4.37,0.273-6.467,1.562c-1.998,1.188-2.605,2.916-2.605,4.137c0,2.512,2.358,4.84,7.289,4.84c5.822,0,8.904-3.223,8.904-6.41c0.008-2.327-1.359-3.489-2.829-4.731H14.703z M10.269,11.951c-2.912,0-4.231-3.765-4.231-6.037c0-0.884,0.168-1.797,0.744-2.511c0.543-0.679,1.489-1.12,2.372-1.12c2.807,0,4.256,3.798,4.256,6.242c0,0.612-0.067,1.694-0.845,2.478c-0.537,0.55-1.438,0.948-2.295,0.951V11.951z M10.302,25.609c-3.621,0-5.957-1.732-5.957-4.142c0-2.408,2.165-3.223,2.911-3.492c1.421-0.479,3.25-0.545,3.555-0.545c0.338,0,0.52,0,0.766,0.034c2.574,1.838,3.706,2.757,3.706,4.479c-0.002,2.073-1.736,3.665-4.982,3.649L10.302,25.609z"/><polygon points="23.254,11.89 23.254,8.521 21.569,8.521 21.569,11.89 18.202,11.89 18.202,13.604 21.569,13.604 21.569,17.00423.254,17.004 23.254,13.604 26.653,13.604 26.653,11.89"/></g></g>
-                </svg>
-            </span>
-            <span class="rrssb-text">google+</span>
-        </a>
-    </li>
-    <li class="rrssb-email">
-        <a href="mailto:?subject=Je%20soutiens%20le%20projet%20du%20bulletin%20unique%20&amp;body=Je%20t%27invite%20%C3%A0%20consulter%20ce%20site%20%3A%20https%3A%2F%2Fwww.bulletinunique.org" title="Envoyer par mail">
-            <span class="rrssb-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve"><g><path d="M20.111 26.147c-2.336 1.051-4.361 1.401-7.125 1.401c-6.462 0-12.146-4.633-12.146-12.265 c0-7.94 5.762-14.833 14.561-14.833c6.853 0 11.8 4.7 11.8 11.252c0 5.684-3.194 9.265-7.399 9.3 c-1.829 0-3.153-0.934-3.347-2.997h-0.077c-1.208 1.986-2.96 2.997-5.023 2.997c-2.532 0-4.361-1.868-4.361-5.062 c0-4.749 3.504-9.071 9.111-9.071c1.713 0 3.7 0.4 4.6 0.973l-1.169 7.203c-0.388 2.298-0.116 3.3 1 3.4 c1.673 0 3.773-2.102 3.773-6.58c0-5.061-3.27-8.994-9.303-8.994c-5.957 0-11.175 4.673-11.175 12.1 c0 6.5 4.2 10.2 10 10.201c1.986 0 4.089-0.43 5.646-1.245L20.111 26.147z M16.646 10.1 c-0.311-0.078-0.701-0.155-1.207-0.155c-2.571 0-4.595 2.53-4.595 5.529c0 1.5 0.7 2.4 1.9 2.4 c1.441 0 2.959-1.828 3.311-4.087L16.646 10.068z"/></g></svg>
-            </span>
-            <span class="rrssb-text">email</span>
-        </a>
-    </li>
-    </ul>
+    <!-- Partage -->
+    <div class="share is-hidden" id="share">
+        <p class="share-title">Faites circuler l'information !</p>
+        <ul class="share-list">
+            <li><a href="https://twitter.com/share?text=Je%20soutiens%20le%20projet%20du%20bulletin%20unique&amp;url=https%3A%2F%2Fwww.bulletinunique.org" title="Partager sur Twitter" class="popup"><svg class="icon icon-fill" aria-hidden="true"><use href="#b-x"/></svg><span class="sr-only">Partager sur Twitter</span></a></li>
+            <li><a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.bulletinunique.org&amp;t=Je%20soutiens%20le%20projet%20du%20bulletin%20unique" title="Partager sur Facebook" class="popup"><svg class="icon icon-fill" aria-hidden="true"><use href="#b-facebook"/></svg><span class="sr-only">Partager sur Facebook</span></a></li>
+            <li><a href="mailto:?subject=Je%20soutiens%20le%20projet%20du%20bulletin%20unique%20&amp;body=Je%20t%27invite%20%C3%A0%20consulter%20ce%20site%20%3A%20https%3A%2F%2Fwww.bulletinunique.org" title="Envoyer par mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span class="sr-only">Envoyer par mail</span></a></li>
+            <li><button type="button" data-copy="https://www.bulletinunique.org" title="Copier le lien" hidden><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><span class="sr-only">Copier le lien</span></button></li>
+        </ul>
     </div>
 
-    <!-- Portfolio Modals -->
-    <!-- Use the modals below to showcase details about your portfolio projects! -->
-
-    <!-- Portfolio Modal 1 -->
-    <div class="portfolio-modal modal fade" id="simplif_gestion" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-                            <!-- Project Details Go Here -->
-                            <h2>Pour une gestion simplifiée des bureaux de votes</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Inscription.png" alt="Pour une gestion simplifiée des bureaux de votes">
-                            <p>Avec la mise en place d’un bulletin unique, la gestion du bureau de vote est simplifiée : plus de retard de livraison, de bulletins manquants, refusés ou oubliés ! L'État ou ses représentants, les préfectures, seront responsables de la mise en page des bulletins. Cela évite les problématiques de bulletins refusés ou réimprimés, surcoût logistique particulièrement dispendieux.</p>
-                            <button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Fenêtres de détail -->
+    <dialog class="dialog" id="simplif_gestion" aria-labelledby="simplif_gestion-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art"><img src="img/illustrations/gestion.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="simplif_gestion-t">Pour une gestion simplifiée des bureaux de votes</h2>
+            <p>Avec la mise en place d’un bulletin unique, la gestion du bureau de vote est simplifiée : plus de retard de livraison, de bulletins manquants, refusés ou oubliés ! L'État ou ses représentants, les préfectures, seront responsables de la mise en page des bulletins. Cela évite les problématiques de bulletins refusés ou réimprimés, surcoût logistique particulièrement dispendieux.</p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
+    </dialog>
 
-    <!-- Portfolio Modal 2 -->
-    <div class="portfolio-modal modal fade" id="reduc_couts" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-                            <!-- Project Details Go Here -->
-                            <h2>Pour des élections moins chères</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Vote.png" alt="POUR des élections moins chères">
-                            <p>Avec la mise en place d’un bulletin unique, l’État peut prendre en charge financièrement l’impression et le transport de tous les bulletins. Cela lui coûtera presque 4 fois moins cher que le système actuel, qui consiste à rembourser les frais de campagne des candidat.e.s ayant obtenu plus de 5% des voix. Par ailleurs, les frais de transport et de gestion administrative sont mécaniquement amoindris.</p>
-				<p><a href="docs/Recap_Chiffres.pdf">Télécharger le document</a></p>
-			     <button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <dialog class="dialog" id="reduc_couts" aria-labelledby="reduc_couts-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art is-sand"><img src="img/illustrations/couts.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="reduc_couts-t">Pour des élections moins chères</h2>
+            <p>Avec la mise en place d’un bulletin unique, l’État peut prendre en charge financièrement l’impression et le transport de tous les bulletins. Cela lui coûtera presque 4 fois moins cher que le système actuel, qui consiste à rembourser les frais de campagne des candidat.e.s ayant obtenu plus de 5% des voix. Par ailleurs, les frais de transport et de gestion administrative sont mécaniquement amoindris.</p>
+            <p><a href="docs/Recap_Chiffres.pdf">Télécharger le document</a></p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
+    </dialog>
 
-    <!-- Portfolio Modal 3 -->
-    <div class="portfolio-modal modal fade" id="augment_equite" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-							<!-- Project Details Go Here -->
-                            <h2>Pour des candidat.e.s tous égaux face au vote</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Egaux.png" alt="Pour des candidat.e.s tous égaux face au vote">
-                            <p>Aujourd’hui le coût d’une élection est un frein à l’aboutissement des candidatures de petits partis, qui ne disposent pas des fonds nécessaires. Avec la mise en place d’un bulletin unique, ce frein disparaît, et la pluralité politique est favorisée ! Le tirage au sort permet d’assurer l’ordre dans lequel les candidat.e.s sont inscris sur le bulletin, comme c’est actuellement le cas pour l’ordre de disposition des bulletins.</p>
-				<button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <dialog class="dialog" id="augment_equite" aria-labelledby="augment_equite-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art"><img src="img/illustrations/egaux.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="augment_equite-t">Pour des candidat.e.s tous égaux face au vote</h2>
+            <p>Aujourd’hui le coût d’une élection est un frein à l’aboutissement des candidatures de petits partis, qui ne disposent pas des fonds nécessaires. Avec la mise en place d’un bulletin unique, ce frein disparaît, et la pluralité politique est favorisée ! Le tirage au sort permet d’assurer l’ordre dans lequel les candidat.e.s sont inscris sur le bulletin, comme c’est actuellement le cas pour l’ordre de disposition des bulletins.</p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
+    </dialog>
 
-    <!-- Portfolio Modal 4 -->
-    <div class="portfolio-modal modal fade" id="impact_ecolo" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-							<!-- Project Details Go Here -->
-                            <h2>Pour des élections plus respectueuses de l’environnement</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Planete.png" alt="Pour des élections plus respectueuses de l’environnement">
-                            <p>Au premier tour des législatives 2017, 1 300 tonnes de bulletins ont été imprimés. Avec la mise en place d’un bulletin unique, seul 110 tonnes de bulletins seront imprimés ! On divise la consommation de papier par 10 !<br />C’est également valable pour l’empreinte carbone que représente le transport de ces bulletins de vote !
-							<br />Source diverses : <a href="http://www.ecoresponsabilite.ademe.fr/n/les-enjeux-du-papier/n:290">http://www.ecoresponsabilite.ademe.fr/n/les-enjeux-du-papier/n:290</a></p>
-                            <button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <dialog class="dialog" id="impact_ecolo" aria-labelledby="impact_ecolo-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art"><img src="img/illustrations/ecolo.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="impact_ecolo-t">Pour des élections plus respectueuses de l’environnement</h2>
+            <p>Au premier tour des législatives 2017, 1 300 tonnes de bulletins ont été imprimés. Avec la mise en place d’un bulletin unique, seul 110 tonnes de bulletins seront imprimés ! On divise la consommation de papier par 10 !<br />C’est également valable pour l’empreinte carbone que représente le transport de ces bulletins de vote !
+                <br />Source diverses : <a href="http://www.ecoresponsabilite.ademe.fr/n/les-enjeux-du-papier/n:290">http://www.ecoresponsabilite.ademe.fr/n/les-enjeux-du-papier/n:290</a></p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
-    <!-- Portfolio Modal 5 -->
-    <div class="portfolio-modal modal fade" id="complex_votants" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-							<!-- Project Details Go Here -->
-                            <h2>“Ce sera trop compliqué”</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Complexe.png" alt="Ce sera trop compliqué">
-                            <p>Le bulletin unique est déjà utilisé dans plusieurs pays, et fonctionne très bien ! Les Américains ont même un des systèmes de vote les plus compliqués au monde, avec plusieurs questions sur un même bulletin ! Il suffira de cocher la case du candidat pour lequel on souhaite voter.</p>
-			    <button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    </dialog>
+
+    <dialog class="dialog" id="complex_votants" aria-labelledby="complex_votants-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art is-sand"><img src="img/illustrations/complexe.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="complex_votants-t">“Ce sera trop compliqué”</h2>
+            <p>Le bulletin unique est déjà utilisé dans plusieurs pays, et fonctionne très bien ! Les Américains ont même un des systèmes de vote les plus compliqués au monde, avec plusieurs questions sur un même bulletin ! Il suffira de cocher la case du candidat pour lequel on souhaite voter.</p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
+    </dialog>
 
-    <!-- Portfolio Modal 5 -->
-    <div class="portfolio-modal modal fade" id="handi_cogni" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-							<!-- Project Details Go Here -->
-                            <h2>“Les personnes en situation de handicap cognitif ou visuel auront des difficultés à voter”</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Isoloir.png" alt="Handicap cognitif ou visuel">
-                            <p>La difficulté pour les personnes en situation de handicap ne sera ni plus ni moins importante qu’à l’heure actuelle, puisque les caractéristiques visuelles ne changeront pas, et chaque candidat ou liste pourra y faire figurer son logo, comme à l’heure actuelle.</p>
-			    <button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <dialog class="dialog" id="handi_cogni" aria-labelledby="handi_cogni-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art"><img src="img/illustrations/accessible.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="handi_cogni-t">“Les personnes en situation de handicap cognitif ou visuel auront des difficultés à voter”</h2>
+            <p>La difficulté pour les personnes en situation de handicap ne sera ni plus ni moins importante qu’à l’heure actuelle, puisque les caractéristiques visuelles ne changeront pas, et chaque candidat ou liste pourra y faire figurer son logo, comme à l’heure actuelle.</p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
+    </dialog>
 
-    <!-- Portfolio Modal 5 -->
-    <div class="portfolio-modal modal fade" id="trop_candidats" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-							<!-- Project Details Go Here -->
-                            <h2>On va avoir trop de candidats</h2>
-                            <img class="img-responsive img-centered" src="img/portfolio/Candidat.e.s_2.png" alt="On va avoir trop de candidats">
-                            <p>La présence des candidats peut être conditionné par un système de soutien citoyen, sous le modèle des Innitiatives Citoyenne Européenne (ICE) par exemple.</p>
-							<p>Dans le cadre des ICE, le parlement européen ouvre une plateforme permettant à tous les citoyens européens de soutenir une initiative. Pour limiter le nombre de candidats, il suffit de proposer une plateforme en ligne permettant d'apporter son soutien à un candidat. Pour être candidat, un prérequis serait donc d'avoir atteint le nombre de soutiens fixé pour l'élection.</p>
-			    <button type="button" class="btn btn-primary" data-dismiss="modal"><i class="fa fa-times"></i> Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <dialog class="dialog" id="trop_candidats" aria-labelledby="trop_candidats-t">
+        <button class="dialog-close" type="button" data-close aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="dialog-art is-sand"><img src="img/illustrations/candidats.svg" width="320" height="240" alt=""></div>
+        <div class="dialog-body">
+            <h2 id="trop_candidats-t">On va avoir trop de candidats</h2>
+            <p>La présence des candidats peut être conditionné par un système de soutien citoyen, sous le modèle des Innitiatives Citoyenne Européenne (ICE) par exemple.</p>
+            <p>Dans le cadre des ICE, le parlement européen ouvre une plateforme permettant à tous les citoyens européens de soutenir une initiative. Pour limiter le nombre de candidats, il suffit de proposer une plateforme en ligne permettant d'apporter son soutien à un candidat. Pour être candidat, un prérequis serait donc d'avoir atteint le nombre de soutiens fixé pour l'élection.</p>
+            <button type="button" class="btn" data-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button>
         </div>
-    </div>
+    </dialog>
 
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="js/jquery.easing.min.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/cbpAnimatedHeader.js"></script>
-
-    <!-- Contact Form JavaScript -->
-    <script src="js/jqBootstrapValidation.js"></script>
-    <script src="js/contact_me.js"></script>
-
-    <script src="js/rrssb.min.js"></script>
-    <!-- Custom Theme JavaScript -->
-    <script src="js/agency.js"></script>
+    <script src="js/main.js" defer></script>
 
 <!-- Piwik -->
 <script type="text/javascript">
@@ -776,8 +551,6 @@
 <noscript><p><img src="//piwik.partipirate.org/piwik.php?idsite=6" style="border:0;" alt="" /></p></noscript>
 <!-- End Piwik Code -->
 
-
-    
 </body>
 
 </html>
